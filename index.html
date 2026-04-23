@@ -9,9 +9,9 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play BLUE_1.</tw-noscript></noscript></tw-story>
-<tw-storydata name="BLUE_1" startnode="1" creator="Twine" creator-version="2.11.1" format="Harlowe" format-version="3.3.9" ifid="0F10A028-9FBA-45A8-A243-EA35A92F537D" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">body, tw-story {
-color:#000000;
-background-color:#A0AEA2;  
+<tw-storydata name="BLUE_1" startnode="1" creator="Twine" creator-version="2.12.0" format="Harlowe" format-version="3.3.9" ifid="0F10A028-9FBA-45A8-A243-EA35A92F537D" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">body, tw-story {
+color:#C2F2EE;
+background-color:#0D2927;  
 text-align:center;
 }
 
@@ -23,7 +23,412 @@ background-size:cover; }
 img {
     max-width: 100%;
     height: auto;
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="Tag01" color="orange"></tw-tag><tw-passagedata pid="1" name="START" tags="" position="200,100" size="100,100"></tw-passagedata></tw-storydata>
+}
+
+tw-story {
+	text-align: left;
+}
+
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="Tag01" color="orange"></tw-tag><tw-passagedata pid="1" name="START" tags="" position="25,0" size="100,100">00시, 학사로 돌아왔다.
+
+내가 거주하는 방은 2층이다.
+
+통유리문을 열면 황토색 긴 복도가 보인다.
+7호실까지 있으나, 내 방은 앞쪽이다.
+
+[[201호 | 1인실]] 문을 연다.</tw-passagedata><tw-passagedata pid="2" name=" 1인실" tags="" position="150,0" size="100,100">문을 여니, 2.2평 정도 되어 보이는 원룸이 있다.
+다행히 혼자 사용하는 공간이다.
+
+문 바로 오른편에 작은 [[옷장|옷장1]]이 있고,
+왼편에는 작은 냉장고와 책상이 있다.
+
+유리창과 유리문으로 막을 수 있는 0.5평짜리 샤워부스가 있다.
+(set: $mental to (random: 50,75))
+	(if: $mental &lt; 65)[
+		그러면 안 된다는 걸 알지만, 너무 바람 쐬러 나가고 싶다.
+        감정소모나 갈등이 최대한 일어나지 않게 해야겠다.]
+    (else: )[
+    	꽤 괜찮은 것 같다.]
+        
+        
+(display: &quot;mental checking&quot;)
+health: $mental</tw-passagedata><tw-passagedata pid="3" name=" 2인실" tags="" position="150,375" size="100,100">문을 여니, 대략 4평 정도 되어 보이는 원룸이 있다.
+룸메이트와 함께 사용하는 공간이다.
+
+왼편과 오른편에 각각
+침대, 책상, [[옷장|옷장2]]이 있다.
+
+시야에 유리벽과 유리문으로 가려진 샤워부스가 보인다.
+
+(set: $mental to (random: 45,60))
+	(if: $mental &lt; 50)[
+		그러면 안 된다는 걸 알지만, 너무 바람 쐬러 나가고 싶다.
+        감정소모나 갈등이 최대한 일어나지 않게 해야겠다.]
+    (else: )[
+    	역시 타인과 함께 살아야 하니, 신경쓰이는 게 많고 생각도 많아진다.
+        그래도 별 수 없다. 견뎌야한다.]</tw-passagedata><tw-passagedata pid="4" name="옷장1" tags="" position="275,0" size="100,100">옷장을 열어본다.
+
+안에는 검은색 일색의 의류들만 있다.
+간혹 회색 트레이닝복 세트도 보인다.
+
+패딩을 벗어 옷걸이에 걸어둔다.
+
+[[물|냉장고1]]을 마셔야겠다
+
+
+
+(display: &quot;mental checking&quot;)
+health: $mental</tw-passagedata><tw-passagedata pid="5" name="냉장고1" tags="" position="400,0" size="100,100">냉장고를 연다.
+
+생수가 있던가?
+어제 아침에 나갈 때, 하나 남은 500ml를 챙겨갔던 것 같다.
+
+..이런, 술병밖에 없다, 역시나.
+
+물을 사와야겠는데, 시간이 될 지 모르겠다.
+
+그때, 바깥에서 문을 두드리는 소리.
+시계를 보니, [[00시 15분|사감1]].
+
+
+
+(display: &quot;mental checking&quot;)
+health: $mental</tw-passagedata><tw-passagedata pid="6" name="사감1" tags="" position="525,0" size="100,100">아직 가타부타 어떠한 대답도 하지 않았는데,
+벌컥- 문이 열린다. (set: $mental to $mental -3)
+(text-color: #D14141)[배려 없는 행동에 살짝 짜증이 치민다.]
+
+&quot;A 학생, 11시 전까지는 들어와야 한다고 몇 번을 말했는데 이제사 들어오면 어떡해?
+전화도 안 받고, 지금 무시하는 거야?&quot;
+
+
+
+[[&quot;죄송합니다. 앞으로 노력할게요.&quot;|사감반응1]]
+
+[[&quot;휴대폰 없는 거 아시잖아요. 저한테 전화하시면 당연히 못 받죠.&quot;|사감반응2]]
+
+
+
+(display: &quot;mental checking&quot;)
+health: $mental</tw-passagedata><tw-passagedata pid="7" name="사감반응1" tags="" position="650,0" size="100,100">&quot;죄송합니다. 앞으로 노력할게요.&quot;
+&quot;저번에도 그렇게 말했던 것 같은데? 예민한 시기인 거 알지만, 좀 조심해줘.&quot;
+
+사감선생님께서는 11시 주의를 던지는 게 목적이셨나 보다.
+그대로 나가신다.
+(text-color: #D14141)[...어떻게 대화 한 번 나눴을 뿐인데, 기분이 안 좋아질까.]
+
+이렇게 허비할 시간이 없다.
+오늘은 [[&#39;그 영화&#39;|탈출1]]가 재개봉되는 날이니까.
+
+(set: $mental to $mental -5)
+(display: &quot;mental checking&quot;)
+health: $mental</tw-passagedata><tw-passagedata pid="8" name="사감반응2" tags="" position="650,25" size="100,100">&quot;휴대폰 없는 거 아시잖아요. 저한테 전화하시면 당연히 못 받죠.&quot;
+&quot;말투 좋게 해요? 그리고 내가 몰라서 물었겠어? 학원 전화로라도 연락했어야지!&quot;
+
+사감선생님이 살짝 씩씩거리시더니 문을 쾅! 닫고 나가신다.
+...그냥 죄송하다고 말하고 넘길 걸 그랬나.
+(text-color: #D14141)[기분이 매우 안 좋아진 게 느껴진다.]
+
+이렇게 허비할 시간이 없다.
+오늘은 [[&#39;그 영화&#39;|탈출1]]가 재개봉되는 날이니까.
+
+(set: $mental to $mental -15)
+(display: &quot;mental checking&quot;)
+ health: $mental</tw-passagedata><tw-passagedata pid="9" name="mental checking" tags="" position="50,600" size="100,100">(if: $mental &lt; 20 and (passage:)&#39;s name is not &quot;기절&quot;)[
+	(go-to: &quot;기절&quot;)
+    ]
+(else-if: $mental&lt;30 and (passage:)&#39;s name is not &quot;잠&quot;)[
+	(go-to: &quot;잠&quot;)
+    ]</tw-passagedata><tw-passagedata pid="10" name="옷장2" tags="" position="275,375" size="100,100">옷장을 열어본다.
+
+안에는 검은색 일색의 의류들만 있다.
+간혹 회색 트레이닝복 세트도 보인다.
+
+패딩을 벗어 옷걸이에 걸어둔다.
+
+[[물|냉장고2]]을 마셔야겠다
+
+
+
+(display: &quot;mental checking&quot;)
+status: $mental</tw-passagedata><tw-passagedata pid="11" name="냉장고2" tags="" position="400,375" size="100,100">냉장고를 연다.
+
+생수가 있던가?
+어제 아침에 나갈 때, 하나 남은 500ml를 챙겨갔던 것 같다.
+
+..이런, 술병밖에 없다, 역시나.
+
+B가 내 냉장고 상황을 보면, 바로 사감한테 꼰지를 게 분명하다.
+내일 나갈 때, 초록병들을 모두 처분해야겠다.
+
+
+
+[[&quot;B, 혹시 물 있어요? 괜찮다면 하나 마셔도 되나요, 내일 사다 드릴게요.&quot;|물B]]</tw-passagedata><tw-passagedata pid="12" name="물B" tags="" position="400,500" size="100,100">&quot;B, 혹시 물 있어요? 괜찮다면 하나 마셔도 되나요, 내일 사다 드릴게요.&quot;
+&quot;제 거 냉장고에 두병 있어요. 한병만 드세요, 저 자기 전 시험 볼 때 마셔야 되니까.&quot;
+
+B가 본인의 물을 나누어주었다.
+감사한 상황인데, (text-color: #D14141)[왜 대화를 나눈 것만으로도 피로도가 쌓이는 것 같지.]
+말을 한 마디도 안 할 수는 없는데.
+
+그때, 바깥에서 문을 두드리는 소리.
+시계를 보니, [[00시 15분|사감2]].
+(set: $mental to $mental-3)
+status: $mental</tw-passagedata><tw-passagedata pid="13" name="사감2" tags="" position="525,375" size="100,100">똑똑- 똑똑-
+
+&quot;안에 A, B 학생 있나요? 들어갈게요.&quot;
+
+아직 가타부타 어떠한 대답도 하지 않았는데,
+벌컥- 문이 열린다. (set: $mental to $mental -3)
+(text-color: #D14141)[배려 없는 행동에 살짝 짜증이 치민다.]
+
+&quot;A학생, 11시 전까지는 들어와야 한다고 몇 번을 말했는데 이제 들어오면 어떡하나요?
+내일 조식 어떻게 할 거에요?&quot;
+
+
+
+[[&quot;음? 조식이요? 먹을게요.&quot;|사감반응3]]
+
+[[&quot;지금 2년째 다니고 있는데, 오늘에서야 물어보신다구요?&quot;|사감반응4]]
+
+
+(display: &quot;mental checking&quot;)
+status: $mental</tw-passagedata><tw-passagedata pid="14" name="사감반응3" tags="" position="650,375" size="100,100">&quot;음? 조식이요? 먹을게요.&quot;
+&quot;그래요, 내일 생일이죠? 축하해요.&quot;
+
+생일 축하를 정말 오랜만에 받은 기분이다.
+별로 기쁘지는 않다.
+
+사감 선생님께서 나와 B를 한 번씩 쳐다보시더니 나가신다.
+(text-color: #D14141)[...어떻게 대화 한 번 나눴을 뿐인데, 기분이 처질까.]
+
+이렇게 허비할 시간이 없다.
+오늘은 [[&#39;그 영화&#39;|탈출2]]가 재개봉되는 날이니까.
+
+
+
+
+
+
+
+
+(set: $mental to $mental -5)
+(display: &quot;mental checking&quot;)
+status: $mental</tw-passagedata><tw-passagedata pid="15" name="사감반응4" tags="" position="650,400" size="100,100">&quot;지금 2년째 다니고 있는데, 오늘에서야 물어보신다구요?&quot;
+&quot;내일이 이번 달 생일자들 챙겨주는 날이라 물어본 거에요.
+스트레스 많이 받는 건 알지만, 하나하나 태클 걸면서 감정싸움하지 마세요.&quot;
+
+...괜한 일에 감정싸움 한 게 맞지만,
+타인의 입으로 사실을 들으니 마음이 덜컥인다.
+
+...그냥 먹는다고 말하고 넘길 걸 그랬나.
+(text-color: #D14141)[기분이 매우 안 좋아진 게 느껴진다.]
+사감 선생님께서도 차갑게 나가신다.
+
+이렇게 허비할 시간이 없다.
+오늘은 [[&#39;그 영화&#39;|탈출2]]가 재개봉되는 날이니까.
+
+
+(set: $mental to $mental -15)
+(display: &quot;mental checking&quot;)
+status: $mental</tw-passagedata><tw-passagedata pid="16" name="탈출1" tags="" position="775,0" size="100,100">00시 30분
+201호를 탈출해 보자.
+
+아마 지금 1층 현관은 잠겨 있을 것이다.
+
+나갈 수 있는 방법은 
+
+
+[[201호 문이다.|Door1]]
+
+[[창문이다.|Glass1]]
+
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="17" name="탈출2" tags="" position="775,375" size="100,100">00시 30분
+202호를 탈출해보자.
+
+아마 지금 1층 현관은 잠겨 있을 것이다.
+...B의 눈은 어떻게 피해야 하지.
+
+[[혼자 나갈까.|Alone]]
+[[B를 꼬셔볼까.|Together]]</tw-passagedata><tw-passagedata pid="18" name="Door1" tags="" position="900,0" size="100,100">문을 열고 나오니, 복도에 아무도 없다.
+다른 방 사람들이 다 자고 있는지 적막하다.
+
+유리문의 잠금이 풀리는 소리도 심장을 선득하게 만든다.
+
+다행히 사감선생님은 본인 방으로 들어가신 듯하다.
+
+1층 현관문은 예상대로 잠겨 있다.
+
+
+
+[[포기하고 다음에 열려 있는 시간대를 노리자.|Give-Up1]]
+
+[[잠금장치를 열고 나가자.|Unlock]]
+
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="19" name="Glass1" tags="" position="900,150" size="100,100">침대 머리맡에 달린 창문을 연다.
+
+작은 사이즈이긴 하지만, 몸을 구겨넣을 정도는 되어 보인다.
+창문 아래로 담배 피는 누군가의 모습이 보인다.
+
+방충망을 옆으로 제끼고 아래를 내다본다.
+그냥 뛰어내리기에 2층은 너무 높은 걸까..?
+
+
+
+[[포기하고 다른 시간대를 노리자.|Give-Up3]]
+
+[[뛰어내리자.|Jump]]
+
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="20" name="Alone" tags="" position="900,375" size="100,100"></tw-passagedata><tw-passagedata pid="21" name="Together" tags="" position="900,400" size="100,100"></tw-passagedata><tw-passagedata pid="22" name="Give-Up1" tags="" position="1025,0" size="100,100">오늘은 날이 아닌가보다.
+
+포기하고 돌아가자.
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+    
+health: $mental</tw-passagedata><tw-passagedata pid="23" name="Unlock" tags="" position="1025,25" size="100,100">지하1층에서 막의자 하나를 끌고 올라온다.
+의자에 올라가니, 문 위쪽의 잠금걸쇠에 손이 닿는다.
+
+(text-color: #D14141)[잠금장치가 허술하게 풀리고,]
+막의자를 원래 자리로 돌려놓는다.
+
+[[문을 밀고 나간다.|Conclusion]]
+
+
+(set: $mental to $mental-5)
+health: $mental</tw-passagedata><tw-passagedata pid="24" name="Conclusion" tags="" position="1150,0" size="100,100">새벽 공기가 닿는다.
+달려나가기 전, 학사를 돌아본다.
+
+(text-color: #D14141)[어, 현관을 다시 어떻게 잠그지?]
+(set: $mental to $mental -7)
+
+[[다시 들어가서 문을 잠근다.|Give-Up2]]
+
+[[무시하고 코엑스로 달려간다.|Unlock2]]
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="25" name="Give-Up2" tags="" position="1275,0" size="100,100">오늘은 날이 아닌가보다.
+
+포기하고 돌아가자.
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+    
+health: $mental</tw-passagedata><tw-passagedata pid="26" name="Unlock2" tags="" position="1275,25" size="100,100">무사히 영화를 보고 돌아왔으나,
+잠그지 못한 현관문 덕분에 사감선생님께서 나의 탈출을 알아버리셨다.
+
+1주일간 복도 청소 하는 것으로 벌을 받았다(?).
+
+탈출을 걸리지 않을 수 있는 방법을 찾아봐야한다.
+
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+    
+health: $mental</tw-passagedata><tw-passagedata pid="27" name="Give-Up3" tags="" position="1025,150" size="100,100">오늘은 날이 아닌가보다.
+
+포기하고 잠이나 자자.
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+   
+health: $mental</tw-passagedata><tw-passagedata pid="28" name="Jump" tags="" position="1025,175" size="100,100">다리를 창 밖으로 내보내고 창틀에 걸터앉는다.
+
+담배 피던 사람이 담배꽁초를 던지고 내 시야에서 멀어진다.
+담배꽁초가 여러 개 버려진 담벼락.
+내가 앉은 창틀에서 어떻게 잘 뛰면 담벼락에 매달릴 수 있을 것 같다.
+
+[[다리에 힘을 준다.|담벼락]]
+
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="29" name="담벼락" tags="" position="1150,175" size="100,100">팔로 창틀을 밀어 뛰어내린다.
+
+쿵- 미야악-
+
+다행히 담벼락을 잘 붙잡았다.
+무릎을 박아 쪼개질 것 같지만, 어디 한군데 부러지진 않았다.
+
+담벼락 너머 고양이가 있었나 보다.
+나의 갑작스러운 등장에 고양이가 도망친다.
+물그릇과 밥그릇이 자리한 것을 보니, 괜히 미안하다.
+
+막상 도망쳐 나오니, 소름이 돋고 (text-color:#D14141)[무섭다는 생각이 든다.]
+(set: $mental to $mental -7)
+
+
+[[도망친 방향 그대로, 다시 들어갈까?|Give-Up4]]
+
+[[무서움은 한순간이다. 코엑스로 뛰어가자.|Run]]
+
+
+health: $mental</tw-passagedata><tw-passagedata pid="30" name="Give-Up4" tags="" position="1275,175" size="100,100">날이 밝으면, 사감선생님께 어떻게 해명해야 할지 걱정되니
+다시 방으로 들어가자, 생각했다.
+
+이런, 뛰어내리는 건 가능했지만
+다시 올라가는 건 불가능하구나
+
+흠....어쩔 수 없지.
+계획대로 영화를 보러 가자
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+    
+health: $mental</tw-passagedata><tw-passagedata pid="31" name="Run" tags="" position="1275,200" size="100,100">엎질러진 물.
+
+갑작스러운 탈출인 것도 맞지만,
+이런 기회가 언제 다시 올 지 모른다.
+
+코엑스로 가자.
+
+(live: 3s)[
+	(go-to: &quot;Re;&quot;)
+    
+    
+    
+health: $mental</tw-passagedata><tw-passagedata pid="32" name="Re;" tags="" position="1400,200" size="100,100">새벽 6시가 되니, 학사 현관문이 다시 열렸다.
+
+다행히 사감선생님께서 지하1층 식당에서 식사 중이신 듯하다
+걸리지 않고 2층으로 올라간다.
+
+..방충망을 열어놓고 가서, 201호 안에 모기가 대량 들어왔다.
+
+어쨌든 탈출의 방법을 찾았다.
+다음번 탈출 전에는 전기모기채와 작은사다리를 준비해두자.
+
+
+
+(live: 5s)[
+	(go-to:&quot;START&quot;)
+    ]
+    
+    
+    
+health: $mental</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
